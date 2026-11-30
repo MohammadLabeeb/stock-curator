@@ -1,0 +1,483 @@
+{
+  "metadata": {
+    "date": "2026-11-30",
+    "run_timestamp": "2026-11-30T11:57:12.413007",
+    "pipeline_version": "1.0.0",
+    "total_news_articles": 1,
+    "total_llm_recs": 1,
+    "total_validated": 1,
+    "total_ml_predictions": 1,
+    "success_rate": 1.0
+  },
+  "llm_recommendations": [
+    {
+      "news_id": "483375916",
+      "stock_name": "HDFC Bank",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "strategic",
+      "reason_for_recommendation": "Partnership with Flipkart for a 10% instant discount on 'Buy Buy 2026' sale with HDFC Bank credit cards, suggesting potential for increased transactions and customer engagement.",
+      "action_to_take": "BUY_SIGNAL",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.7,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://www.gadgets360.com/mobiles/news/flipkart-buy-buy-2026-sale-india-soon-deals-teased-iphone-17-nothing-phone-4b-samsung-galaxy-s25-12396336",
+      "equity_name": "HDFC BANK LTD",
+      "instrument_key": "NSE_EQ|INE040A01034",
+      "trading_symbol": "HDFCBANK",
+      "isin": "INE040A01034",
+      "validated": true,
+      "validation_method": "name match",
+      "extraction_timestamp": "2026-11-30T11:57:10.661781"
+    }
+  ],
+  "ml_predictions": [
+    {
+      "symbol": "HDFCBANK",
+      "status": "SUCCESS",
+      "direction": "DOWN",
+      "confidence": 0.6395297050476074,
+      "probability_up": 0.3604702949523926,
+      "probability_down": 0.6395297050476074,
+      "latest_close": 857.25,
+      "historical_data": {
+        "2026-09-01": {
+          "Open": 705.05,
+          "High": 715.45,
+          "Low": 698.5,
+          "Close": 711.9,
+          "Volume": 44417092
+        },
+        "2026-09-02": {
+          "Open": 702.3,
+          "High": 705.65,
+          "Low": 700.0,
+          "Close": 700.8,
+          "Volume": 36950338
+        },
+        "2026-09-03": {
+          "Open": 705.0,
+          "High": 712.6,
+          "Low": 705.0,
+          "Close": 706.65,
+          "Volume": 27770641
+        },
+        "2026-09-04": {
+          "Open": 708.35,
+          "High": 716.5,
+          "Low": 708.35,
+          "Close": 712.1,
+          "Volume": 14488024
+        },
+        "2026-09-07": {
+          "Open": 712.1,
+          "High": 713.0,
+          "Low": 707.05,
+          "Close": 710.5,
+          "Volume": 12180390
+        },
+        "2026-09-08": {
+          "Open": 707.1,
+          "High": 708.9,
+          "Low": 703.0,
+          "Close": 703.0,
+          "Volume": 19883515
+        },
+        "2026-09-09": {
+          "Open": 698.0,
+          "High": 700.0,
+          "Low": 687.1,
+          "Close": 687.1,
+          "Volume": 39173990
+        },
+        "2026-09-10": {
+          "Open": 687.1,
+          "High": 694.5,
+          "Low": 686.2,
+          "Close": 693.8,
+          "Volume": 27108053
+        },
+        "2026-09-11": {
+          "Open": 683.9,
+          "High": 709.0,
+          "Low": 681.9,
+          "Close": 708.25,
+          "Volume": 31411934
+        },
+        "2026-09-15": {
+          "Open": 722.4,
+          "High": 730.75,
+          "Low": 715.05,
+          "Close": 716.55,
+          "Volume": 50387632
+        },
+        "2026-09-16": {
+          "Open": 714.9,
+          "High": 725.4,
+          "Low": 710.85,
+          "Close": 721.5,
+          "Volume": 27476943
+        },
+        "2026-09-17": {
+          "Open": 717.5,
+          "High": 719.4,
+          "Low": 713.0,
+          "Close": 713.0,
+          "Volume": 21543303
+        },
+        "2026-09-18": {
+          "Open": 715.25,
+          "High": 733.8,
+          "Low": 715.25,
+          "Close": 731.0,
+          "Volume": 39400710
+        },
+        "2026-09-21": {
+          "Open": 731.0,
+          "High": 742.65,
+          "Low": 729.05,
+          "Close": 739.5,
+          "Volume": 35482683
+        },
+        "2026-09-22": {
+          "Open": 738.85,
+          "High": 749.3,
+          "Low": 738.6,
+          "Close": 738.6,
+          "Volume": 35483669
+        },
+        "2026-09-23": {
+          "Open": 735.65,
+          "High": 742.8,
+          "Low": 734.0,
+          "Close": 737.25,
+          "Volume": 23197231
+        },
+        "2026-09-24": {
+          "Open": 725.0,
+          "High": 734.85,
+          "Low": 722.7,
+          "Close": 728.9,
+          "Volume": 29575194
+        },
+        "2026-09-25": {
+          "Open": 723.0,
+          "High": 739.65,
+          "Low": 723.0,
+          "Close": 735.6,
+          "Volume": 19853034
+        },
+        "2026-09-28": {
+          "Open": 731.6,
+          "High": 733.0,
+          "Low": 718.1,
+          "Close": 719.05,
+          "Volume": 21675579
+        },
+        "2026-09-29": {
+          "Open": 713.7,
+          "High": 722.7,
+          "Low": 706.25,
+          "Close": 722.7,
+          "Volume": 42755901
+        },
+        "2026-09-30": {
+          "Open": 711.5,
+          "High": 720.3,
+          "Low": 708.7,
+          "Close": 708.7,
+          "Volume": 39365496
+        },
+        "2026-10-01": {
+          "Open": 708.4,
+          "High": 721.3,
+          "Low": 707.1,
+          "Close": 721.2,
+          "Volume": 37389857
+        },
+        "2026-10-05": {
+          "Open": 731.95,
+          "High": 734.2,
+          "Low": 701.25,
+          "Close": 704.8,
+          "Volume": 66056690
+        },
+        "2026-10-06": {
+          "Open": 705.6,
+          "High": 714.7,
+          "Low": 701.0,
+          "Close": 711.45,
+          "Volume": 26568270
+        },
+        "2026-10-07": {
+          "Open": 708.55,
+          "High": 711.0,
+          "Low": 701.7,
+          "Close": 702.75,
+          "Volume": 29944008
+        },
+        "2026-10-08": {
+          "Open": 704.05,
+          "High": 705.8,
+          "Low": 690.5,
+          "Close": 692.25,
+          "Volume": 26808765
+        },
+        "2026-10-09": {
+          "Open": 696.6,
+          "High": 710.15,
+          "Low": 695.3,
+          "Close": 707.25,
+          "Volume": 18397972
+        },
+        "2026-10-12": {
+          "Open": 707.5,
+          "High": 711.85,
+          "Low": 700.35,
+          "Close": 704.9,
+          "Volume": 18197879
+        },
+        "2026-10-13": {
+          "Open": 707.0,
+          "High": 716.5,
+          "Low": 705.1,
+          "Close": 714.0,
+          "Volume": 18838639
+        },
+        "2026-10-14": {
+          "Open": 712.3,
+          "High": 718.55,
+          "Low": 707.95,
+          "Close": 710.7,
+          "Volume": 23945373
+        },
+        "2026-10-15": {
+          "Open": 715.0,
+          "High": 728.0,
+          "Low": 710.7,
+          "Close": 726.85,
+          "Volume": 37365177
+        },
+        "2026-10-16": {
+          "Open": 727.9,
+          "High": 734.9,
+          "Low": 724.3,
+          "Close": 728.85,
+          "Volume": 28936902
+        },
+        "2026-10-19": {
+          "Open": 733.4,
+          "High": 733.4,
+          "Low": 707.15,
+          "Close": 712.0,
+          "Volume": 33524133
+        },
+        "2026-10-21": {
+          "Open": 709.55,
+          "High": 715.4,
+          "Low": 698.25,
+          "Close": 706.95,
+          "Volume": 26573703
+        },
+        "2026-10-22": {
+          "Open": 701.45,
+          "High": 703.35,
+          "Low": 689.1,
+          "Close": 694.05,
+          "Volume": 60280576
+        },
+        "2026-10-23": {
+          "Open": 692.55,
+          "High": 696.8,
+          "Low": 686.85,
+          "Close": 692.8,
+          "Volume": 18989022
+        },
+        "2026-10-26": {
+          "Open": 692.1,
+          "High": 693.8,
+          "Low": 684.0,
+          "Close": 688.05,
+          "Volume": 23489755
+        },
+        "2026-10-27": {
+          "Open": 689.7,
+          "High": 690.25,
+          "Low": 678.65,
+          "Close": 680.2,
+          "Volume": 40614930
+        },
+        "2026-10-28": {
+          "Open": 674.15,
+          "High": 687.1,
+          "Low": 669.2,
+          "Close": 685.3,
+          "Volume": 28534206
+        },
+        "2026-10-29": {
+          "Open": 681.2,
+          "High": 686.8,
+          "Low": 678.1,
+          "Close": 683.3,
+          "Volume": 31422790
+        },
+        "2026-10-30": {
+          "Open": 683.3,
+          "High": 695.5,
+          "Low": 680.85,
+          "Close": 692.8,
+          "Volume": 21296902
+        },
+        "2026-11-02": {
+          "Open": 694.3,
+          "High": 700.75,
+          "Low": 688.6,
+          "Close": 700.0,
+          "Volume": 21480587
+        },
+        "2026-11-03": {
+          "Open": 708.0,
+          "High": 725.8,
+          "Low": 706.05,
+          "Close": 725.5,
+          "Volume": 42746644
+        },
+        "2026-11-04": {
+          "Open": 722.8,
+          "High": 741.3,
+          "Low": 719.25,
+          "Close": 736.7,
+          "Volume": 50677695
+        },
+        "2026-11-05": {
+          "Open": 760.0,
+          "High": 762.7,
+          "Low": 749.1,
+          "Close": 760.0,
+          "Volume": 65401905
+        },
+        "2026-11-06": {
+          "Open": 764.4,
+          "High": 788.25,
+          "Low": 754.05,
+          "Close": 788.25,
+          "Volume": 73482878
+        },
+        "2026-11-08": {
+          "Open": 788.9,
+          "High": 795.0,
+          "Low": 782.55,
+          "Close": 784.1,
+          "Volume": 7207078
+        },
+        "2026-11-09": {
+          "Open": 797.0,
+          "High": 801.9,
+          "Low": 785.95,
+          "Close": 798.15,
+          "Volume": 64826814
+        },
+        "2026-11-11": {
+          "Open": 810.1,
+          "High": 817.85,
+          "Low": 800.55,
+          "Close": 806.6,
+          "Volume": 56398940
+        },
+        "2026-11-12": {
+          "Open": 803.0,
+          "High": 815.0,
+          "Low": 798.65,
+          "Close": 812.3,
+          "Volume": 38292509
+        },
+        "2026-11-13": {
+          "Open": 808.0,
+          "High": 808.8,
+          "Low": 798.0,
+          "Close": 804.0,
+          "Volume": 23442886
+        },
+        "2026-11-16": {
+          "Open": 804.0,
+          "High": 817.8,
+          "Low": 802.4,
+          "Close": 816.5,
+          "Volume": 27152881
+        },
+        "2026-11-17": {
+          "Open": 811.0,
+          "High": 821.0,
+          "Low": 810.85,
+          "Close": 814.95,
+          "Volume": 34909357
+        },
+        "2026-11-18": {
+          "Open": 813.9,
+          "High": 816.5,
+          "Low": 804.2,
+          "Close": 808.15,
+          "Volume": 21579720
+        },
+        "2026-11-19": {
+          "Open": 807.2,
+          "High": 822.0,
+          "Low": 804.2,
+          "Close": 821.8,
+          "Volume": 24089874
+        },
+        "2026-11-20": {
+          "Open": 815.5,
+          "High": 850.35,
+          "Low": 815.5,
+          "Close": 846.0,
+          "Volume": 70110384
+        },
+        "2026-11-23": {
+          "Open": 855.0,
+          "High": 859.7,
+          "Low": 814.05,
+          "Close": 817.8,
+          "Volume": 55628667
+        },
+        "2026-11-25": {
+          "Open": 833.1,
+          "High": 850.5,
+          "Low": 831.55,
+          "Close": 846.2,
+          "Volume": 48187313
+        },
+        "2026-11-26": {
+          "Open": 849.1,
+          "High": 871.6,
+          "Low": 844.3,
+          "Close": 862.0,
+          "Volume": 70517167
+        },
+        "2026-11-27": {
+          "Open": 857.9,
+          "High": 866.25,
+          "Low": 855.3,
+          "Close": 857.25,
+          "Volume": 32950848
+        }
+      },
+      "error": null
+    }
+  ],
+  "combined_signals": [
+    {
+      "symbol": "HDFCBANK",
+      "llm_action": "BUY_SIGNAL",
+      "llm_reason": "Partnership with Flipkart for a 10% instant discount on 'Buy Buy 2026' sale with HDFC Bank credit cards, suggesting potential for increased transactions and customer engagement.",
+      "ml_direction": "DOWN",
+      "ml_confidence": 0.6395297050476074,
+      "recommendation": "HOLD",
+      "latest_price": 857.25
+    }
+  ]
+}
