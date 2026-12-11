@@ -1,0 +1,483 @@
+{
+  "metadata": {
+    "date": "2026-12-11",
+    "run_timestamp": "2026-12-11T18:25:31.315548",
+    "pipeline_version": "1.0.0",
+    "total_news_articles": 1,
+    "total_llm_recs": 1,
+    "total_validated": 1,
+    "total_ml_predictions": 1,
+    "success_rate": 1.0
+  },
+  "llm_recommendations": [
+    {
+      "news_id": 485700010,
+      "stock_name": "Tata Motors",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "strategic",
+      "reason_for_recommendation": "Raising commercial vehicle prices by up to 2 per cent from January 1 to offset rising commodity prices and input costs",
+      "action_to_take": "BUY_SIGNAL",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.7,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://zeenews.india.com/auto/article-tata-motors-to-raise-commercial-vehicle-prices-by-up-to-2-pc-from-jan-1-3164520",
+      "equity_name": "TATA MOTORS LIMITED",
+      "instrument_key": "NSE_EQ|INE155A01022",
+      "trading_symbol": "TATAMOTORS",
+      "isin": "INE155A01022",
+      "validated": true,
+      "validation_method": "name match",
+      "extraction_timestamp": "2026-12-11T18:25:29.537047"
+    }
+  ],
+  "ml_predictions": [
+    {
+      "symbol": "TATAMOTORS",
+      "status": "SUCCESS",
+      "direction": "DOWN",
+      "confidence": 0.561664342880249,
+      "probability_up": 0.4383356273174286,
+      "probability_down": 0.561664342880249,
+      "latest_close": 258.0,
+      "historical_data": {
+        "2026-09-15": {
+          "Open": 320.0,
+          "High": 320.15,
+          "Low": 303.5,
+          "Close": 303.6,
+          "Volume": 19003987
+        },
+        "2026-09-16": {
+          "Open": 304.25,
+          "High": 306.0,
+          "Low": 299.3,
+          "Close": 301.0,
+          "Volume": 12264774
+        },
+        "2026-09-17": {
+          "Open": 301.0,
+          "High": 319.8,
+          "Low": 299.75,
+          "Close": 314.5,
+          "Volume": 11903808
+        },
+        "2026-09-18": {
+          "Open": 309.6,
+          "High": 310.0,
+          "Low": 301.5,
+          "Close": 303.8,
+          "Volume": 18037112
+        },
+        "2026-09-21": {
+          "Open": 303.8,
+          "High": 303.8,
+          "Low": 299.1,
+          "Close": 301.65,
+          "Volume": 8488497
+        },
+        "2026-09-22": {
+          "Open": 302.1,
+          "High": 302.8,
+          "Low": 298.5,
+          "Close": 300.05,
+          "Volume": 6935097
+        },
+        "2026-09-23": {
+          "Open": 300.1,
+          "High": 302.65,
+          "Low": 298.7,
+          "Close": 300.5,
+          "Volume": 4683895
+        },
+        "2026-09-24": {
+          "Open": 299.8,
+          "High": 300.95,
+          "Low": 295.0,
+          "Close": 295.0,
+          "Volume": 9126313
+        },
+        "2026-09-25": {
+          "Open": 297.0,
+          "High": 297.7,
+          "Low": 288.0,
+          "Close": 290.45,
+          "Volume": 22634929
+        },
+        "2026-09-28": {
+          "Open": 290.45,
+          "High": 291.2,
+          "Low": 280.2,
+          "Close": 281.75,
+          "Volume": 14063134
+        },
+        "2026-09-29": {
+          "Open": 279.0,
+          "High": 281.4,
+          "Low": 272.2,
+          "Close": 280.95,
+          "Volume": 18903507
+        },
+        "2026-09-30": {
+          "Open": 281.0,
+          "High": 287.05,
+          "Low": 280.1,
+          "Close": 283.5,
+          "Volume": 11539983
+        },
+        "2026-10-01": {
+          "Open": 280.0,
+          "High": 281.3,
+          "Low": 273.35,
+          "Close": 279.4,
+          "Volume": 15258191
+        },
+        "2026-10-05": {
+          "Open": 280.1,
+          "High": 289.8,
+          "Low": 278.95,
+          "Close": 288.65,
+          "Volume": 13512719
+        },
+        "2026-10-06": {
+          "Open": 288.4,
+          "High": 290.4,
+          "Low": 285.1,
+          "Close": 285.8,
+          "Volume": 7578840
+        },
+        "2026-10-07": {
+          "Open": 285.6,
+          "High": 286.65,
+          "Low": 280.8,
+          "Close": 283.0,
+          "Volume": 9266278
+        },
+        "2026-10-08": {
+          "Open": 283.45,
+          "High": 284.35,
+          "Low": 273.0,
+          "Close": 273.0,
+          "Volume": 7215586
+        },
+        "2026-10-09": {
+          "Open": 275.8,
+          "High": 280.95,
+          "Low": 274.6,
+          "Close": 279.9,
+          "Volume": 6477363
+        },
+        "2026-10-12": {
+          "Open": 280.1,
+          "High": 285.75,
+          "Low": 277.8,
+          "Close": 284.45,
+          "Volume": 9423664
+        },
+        "2026-10-13": {
+          "Open": 284.3,
+          "High": 286.4,
+          "Low": 281.35,
+          "Close": 285.85,
+          "Volume": 9241042
+        },
+        "2026-10-14": {
+          "Open": 285.5,
+          "High": 285.7,
+          "Low": 282.0,
+          "Close": 283.8,
+          "Volume": 5899239
+        },
+        "2026-10-15": {
+          "Open": 283.1,
+          "High": 288.45,
+          "Low": 281.35,
+          "Close": 287.05,
+          "Volume": 8907582
+        },
+        "2026-10-16": {
+          "Open": 287.05,
+          "High": 287.4,
+          "Low": 283.15,
+          "Close": 286.85,
+          "Volume": 6299584
+        },
+        "2026-10-19": {
+          "Open": 284.0,
+          "High": 285.85,
+          "Low": 277.8,
+          "Close": 278.0,
+          "Volume": 5268186
+        },
+        "2026-10-21": {
+          "Open": 278.0,
+          "High": 280.7,
+          "Low": 271.65,
+          "Close": 275.7,
+          "Volume": 7731093
+        },
+        "2026-10-22": {
+          "Open": 272.9,
+          "High": 273.3,
+          "Low": 267.85,
+          "Close": 270.0,
+          "Volume": 9569152
+        },
+        "2026-10-23": {
+          "Open": 270.0,
+          "High": 270.55,
+          "Low": 259.35,
+          "Close": 264.6,
+          "Volume": 10468785
+        },
+        "2026-10-26": {
+          "Open": 264.2,
+          "High": 264.65,
+          "Low": 259.4,
+          "Close": 263.7,
+          "Volume": 8761869
+        },
+        "2026-10-27": {
+          "Open": 263.5,
+          "High": 264.8,
+          "Low": 260.7,
+          "Close": 261.2,
+          "Volume": 8551856
+        },
+        "2026-10-28": {
+          "Open": 261.95,
+          "High": 266.5,
+          "Low": 259.1,
+          "Close": 263.6,
+          "Volume": 7572956
+        },
+        "2026-10-29": {
+          "Open": 263.5,
+          "High": 267.0,
+          "Low": 262.2,
+          "Close": 266.0,
+          "Volume": 4787198
+        },
+        "2026-10-30": {
+          "Open": 266.0,
+          "High": 266.95,
+          "Low": 263.1,
+          "Close": 265.4,
+          "Volume": 5242342
+        },
+        "2026-11-02": {
+          "Open": 267.0,
+          "High": 274.0,
+          "Low": 267.0,
+          "Close": 272.4,
+          "Volume": 7287896
+        },
+        "2026-11-03": {
+          "Open": 273.35,
+          "High": 278.2,
+          "Low": 271.9,
+          "Close": 276.7,
+          "Volume": 6461269
+        },
+        "2026-11-04": {
+          "Open": 276.2,
+          "High": 281.35,
+          "Low": 274.2,
+          "Close": 278.5,
+          "Volume": 9293718
+        },
+        "2026-11-05": {
+          "Open": 284.0,
+          "High": 296.35,
+          "Low": 284.0,
+          "Close": 293.7,
+          "Volume": 16264124
+        },
+        "2026-11-06": {
+          "Open": 292.3,
+          "High": 292.3,
+          "Low": 286.3,
+          "Close": 292.0,
+          "Volume": 7506108
+        },
+        "2026-11-08": {
+          "Open": 294.0,
+          "High": 296.0,
+          "Low": 293.5,
+          "Close": 295.3,
+          "Volume": 1831112
+        },
+        "2026-11-09": {
+          "Open": 295.6,
+          "High": 296.0,
+          "Low": 290.75,
+          "Close": 295.0,
+          "Volume": 6787416
+        },
+        "2026-11-11": {
+          "Open": 298.5,
+          "High": 301.0,
+          "Low": 296.2,
+          "Close": 299.25,
+          "Volume": 7993192
+        },
+        "2026-11-12": {
+          "Open": 300.0,
+          "High": 301.85,
+          "Low": 293.6,
+          "Close": 297.25,
+          "Volume": 6989265
+        },
+        "2026-11-13": {
+          "Open": 297.25,
+          "High": 297.3,
+          "Low": 287.25,
+          "Close": 287.4,
+          "Volume": 9462724
+        },
+        "2026-11-16": {
+          "Open": 272.1,
+          "High": 272.95,
+          "Low": 260.35,
+          "Close": 262.4,
+          "Volume": 46771481
+        },
+        "2026-11-17": {
+          "Open": 262.4,
+          "High": 268.5,
+          "Low": 259.0,
+          "Close": 259.2,
+          "Volume": 18846627
+        },
+        "2026-11-18": {
+          "Open": 259.2,
+          "High": 259.3,
+          "Low": 252.2,
+          "Close": 252.55,
+          "Volume": 13932893
+        },
+        "2026-11-19": {
+          "Open": 252.9,
+          "High": 263.5,
+          "Low": 251.5,
+          "Close": 263.5,
+          "Volume": 22086529
+        },
+        "2026-11-20": {
+          "Open": 262.3,
+          "High": 267.95,
+          "Low": 261.25,
+          "Close": 266.35,
+          "Volume": 13667727
+        },
+        "2026-11-23": {
+          "Open": 266.8,
+          "High": 269.0,
+          "Low": 259.0,
+          "Close": 259.0,
+          "Volume": 9631950
+        },
+        "2026-11-25": {
+          "Open": 260.0,
+          "High": 262.7,
+          "Low": 256.5,
+          "Close": 262.1,
+          "Volume": 12567141
+        },
+        "2026-11-26": {
+          "Open": 262.6,
+          "High": 262.7,
+          "Low": 259.5,
+          "Close": 262.0,
+          "Volume": 5976340
+        },
+        "2026-11-27": {
+          "Open": 261.0,
+          "High": 261.8,
+          "Low": 257.5,
+          "Close": 258.0,
+          "Volume": 7572767
+        },
+        "2026-11-30": {
+          "Open": 260.0,
+          "High": 264.15,
+          "Low": 258.8,
+          "Close": 260.85,
+          "Volume": 12547498
+        },
+        "2026-12-01": {
+          "Open": 265.9,
+          "High": 273.8,
+          "Low": 265.0,
+          "Close": 269.85,
+          "Volume": 29142317
+        },
+        "2026-12-02": {
+          "Open": 269.8,
+          "High": 270.3,
+          "Low": 262.85,
+          "Close": 262.85,
+          "Volume": 7303737
+        },
+        "2026-12-03": {
+          "Open": 264.0,
+          "High": 265.85,
+          "Low": 257.1,
+          "Close": 260.1,
+          "Volume": 8055563
+        },
+        "2026-12-04": {
+          "Open": 260.0,
+          "High": 260.1,
+          "Low": 255.8,
+          "Close": 259.0,
+          "Volume": 8066349
+        },
+        "2026-12-07": {
+          "Open": 259.0,
+          "High": 260.75,
+          "Low": 256.75,
+          "Close": 260.65,
+          "Volume": 5448262
+        },
+        "2026-12-08": {
+          "Open": 261.0,
+          "High": 264.75,
+          "Low": 259.9,
+          "Close": 262.15,
+          "Volume": 6290328
+        },
+        "2026-12-09": {
+          "Open": 260.0,
+          "High": 262.7,
+          "Low": 258.25,
+          "Close": 260.75,
+          "Volume": 10512459
+        },
+        "2026-12-10": {
+          "Open": 259.5,
+          "High": 263.65,
+          "Low": 257.1,
+          "Close": 258.0,
+          "Volume": 12402291
+        }
+      },
+      "error": null
+    }
+  ],
+  "combined_signals": [
+    {
+      "symbol": "TATAMOTORS",
+      "llm_action": "BUY_SIGNAL",
+      "llm_reason": "Raising commercial vehicle prices by up to 2 per cent from January 1 to offset rising commodity prices and input costs",
+      "ml_direction": "DOWN",
+      "ml_confidence": 0.561664342880249,
+      "recommendation": "HOLD",
+      "latest_price": 258.0
+    }
+  ]
+}
