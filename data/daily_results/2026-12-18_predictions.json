@@ -1,0 +1,1063 @@
+{
+  "metadata": {
+    "date": "2026-12-18",
+    "run_timestamp": "2026-12-18T08:31:26.005012",
+    "pipeline_version": "1.0.0",
+    "total_news_articles": 3,
+    "total_llm_recs": 6,
+    "total_validated": 5,
+    "total_ml_predictions": 2,
+    "success_rate": 0.6666666666666666
+  },
+  "llm_recommendations": [
+    {
+      "news_id": 487037208,
+      "stock_name": "Sillverton Industries",
+      "is_ipo": true,
+      "ipo_details": {
+        "expected_listing_date": "December 23",
+        "price_range": "\u20b968-72",
+        "issue_size": "\u20b9425 crore"
+      },
+      "news_type": "ipo",
+      "reason_for_recommendation": "IPO closing for subscription, subscribed 3.81 times with strong investor participation.",
+      "action_to_take": "IPO_WATCH",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.85,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
+      "equity_name": "Sillverton Industries",
+      "instrument_key": null,
+      "trading_symbol": "IPO_PENDING",
+      "isin": null,
+      "validated": true,
+      "validation_method": "ipo_stock",
+      "extraction_timestamp": "2026-12-18T08:31:23.430975"
+    },
+    {
+      "news_id": 487037208,
+      "stock_name": "Svatantra Microfin",
+      "is_ipo": true,
+      "ipo_details": {
+        "expected_listing_date": null,
+        "price_range": "\u20b9104-110",
+        "issue_size": "\u20b92,115 crore"
+      },
+      "news_type": "ipo",
+      "reason_for_recommendation": "IPO closing for subscription, crossing full subscription (1.02 times) led by QIB demand.",
+      "action_to_take": "IPO_WATCH",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.85,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://www.thehindubusinessline.com/markets/sillverton-industries-ipo-subscribed-4-times-svatantra-microfin-issue-crosses-1x-on-final-day/article71830306.ece",
+      "equity_name": "Svatantra Microfin",
+      "instrument_key": null,
+      "trading_symbol": "IPO_PENDING",
+      "isin": null,
+      "validated": true,
+      "validation_method": "ipo_stock",
+      "extraction_timestamp": "2026-12-18T08:31:23.430993"
+    },
+    {
+      "news_id": 487036996,
+      "stock_name": "Huawei Technologies",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "strategic",
+      "reason_for_recommendation": "Aims to double AI chip shipments in 2027 to over 2 million, though constrained by memory shortages.",
+      "action_to_take": "BUY_SIGNAL",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": "2027",
+      "confidence": 0.7,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+      "equity_name": "CIGNITI TECHNOLOGIES LTD",
+      "instrument_key": "NSE_EQ|INE675C01017",
+      "trading_symbol": "CIGNITITEC",
+      "isin": "INE675C01017",
+      "validated": true,
+      "validation_method": "fuzzy match",
+      "extraction_timestamp": "2026-12-18T08:31:23.473997"
+    },
+    {
+      "news_id": 487036996,
+      "stock_name": "Nvidia",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "strategic",
+      "reason_for_recommendation": "Facing mounting scrutiny, smuggling probes regarding customers, and suspension of certain export-compliant shipments to China.",
+      "action_to_take": "SELL_SIGNAL",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.75,
+      "sentiment": "negative",
+      "analyst_consensus": null,
+      "news_url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+      "equity_name": "Nvidia",
+      "instrument_key": null,
+      "trading_symbol": null,
+      "isin": null,
+      "validated": false,
+      "validation_error": "Stock not found in master database",
+      "extraction_timestamp": "2026-12-18T08:31:23.511895"
+    },
+    {
+      "news_id": 487036996,
+      "stock_name": "Semiconductor Manufacturing International Corp (SMIC)",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "strategic",
+      "reason_for_recommendation": "Serving as key domestic contract chipmaker for Huawei, facing constraints and yields above 40% for AI-chip dies.",
+      "action_to_take": "WATCH",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.65,
+      "sentiment": "neutral",
+      "analyst_consensus": null,
+      "news_url": "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+      "equity_name": "D.B.CORP LTD",
+      "instrument_key": "NSE_EQ|INE950I01011",
+      "trading_symbol": "DBCORP",
+      "isin": "INE950I01011",
+      "validated": true,
+      "validation_method": "fuzzy match",
+      "extraction_timestamp": "2026-12-18T08:31:23.565872"
+    },
+    {
+      "news_id": 487032790,
+      "stock_name": "BSE Limited",
+      "is_ipo": false,
+      "ipo_details": null,
+      "news_type": "analyst_coverage",
+      "reason_for_recommendation": "Stock jumped 7.6% as brokerages raised targets following pricing revision.",
+      "action_to_take": "BUY_SIGNAL",
+      "buy_price": null,
+      "target_price": null,
+      "target_price_range": null,
+      "timeframe": null,
+      "confidence": 0.8,
+      "sentiment": "positive",
+      "analyst_consensus": null,
+      "news_url": "https://www.thehindubusinessline.com/markets/bse-shares-jump-76-as-brokerages-raise-targets-after-pricing-revision/article71830281.ece",
+      "equity_name": "BSE LIMITED",
+      "instrument_key": "NSE_EQ|INE118H01025",
+      "trading_symbol": "BSE",
+      "isin": "INE118H01025",
+      "validated": true,
+      "validation_method": "name match",
+      "extraction_timestamp": "2026-12-18T08:31:23.565881"
+    }
+  ],
+  "ml_predictions": [
+    {
+      "symbol": "CIGNITITEC",
+      "status": "FAILED",
+      "direction": "N/A",
+      "confidence": null,
+      "probability_up": null,
+      "probability_down": null,
+      "latest_close": null,
+      "historical_data": null,
+      "error": "Insufficient data or feature engineering failed"
+    },
+    {
+      "symbol": "BSE",
+      "status": "SUCCESS",
+      "direction": "UP",
+      "confidence": 0.6755935549736023,
+      "probability_up": 0.6755935549736023,
+      "probability_down": 0.3244064450263977,
+      "latest_close": 3953.0,
+      "historical_data": {
+        "2026-09-22": {
+          "Open": 3170.8,
+          "High": 3254.0,
+          "Low": 3170.8,
+          "Close": 3235.0,
+          "Volume": 3165566
+        },
+        "2026-09-23": {
+          "Open": 3249.0,
+          "High": 3280.0,
+          "Low": 3214.2,
+          "Close": 3270.7,
+          "Volume": 2796681
+        },
+        "2026-09-24": {
+          "Open": 3235.0,
+          "High": 3308.0,
+          "Low": 3175.0,
+          "Close": 3183.8,
+          "Volume": 5659943
+        },
+        "2026-09-25": {
+          "Open": 3206.1,
+          "High": 3209.7,
+          "Low": 3155.3,
+          "Close": 3191.5,
+          "Volume": 4501619
+        },
+        "2026-09-28": {
+          "Open": 3180.0,
+          "High": 3180.0,
+          "Low": 3075.1,
+          "Close": 3097.5,
+          "Volume": 3931632
+        },
+        "2026-09-29": {
+          "Open": 3100.0,
+          "High": 3200.0,
+          "Low": 3100.0,
+          "Close": 3200.0,
+          "Volume": 30101047
+        },
+        "2026-09-30": {
+          "Open": 3138.9,
+          "High": 3149.0,
+          "Low": 3075.0,
+          "Close": 3092.0,
+          "Volume": 6411793
+        },
+        "2026-10-01": {
+          "Open": 3089.9,
+          "High": 3139.0,
+          "Low": 3000.0,
+          "Close": 3046.0,
+          "Volume": 6273089
+        },
+        "2026-10-05": {
+          "Open": 3052.0,
+          "High": 3181.0,
+          "Low": 3036.0,
+          "Close": 3179.6,
+          "Volume": 6735475
+        },
+        "2026-10-06": {
+          "Open": 3209.0,
+          "High": 3305.0,
+          "Low": 3206.5,
+          "Close": 3305.0,
+          "Volume": 6869765
+        },
+        "2026-10-07": {
+          "Open": 3265.0,
+          "High": 3372.6,
+          "Low": 3246.5,
+          "Close": 3356.0,
+          "Volume": 6608257
+        },
+        "2026-10-08": {
+          "Open": 3355.0,
+          "High": 3389.0,
+          "Low": 3311.0,
+          "Close": 3334.8,
+          "Volume": 4342269
+        },
+        "2026-10-09": {
+          "Open": 3330.0,
+          "High": 3348.8,
+          "Low": 3262.8,
+          "Close": 3287.2,
+          "Volume": 3243473
+        },
+        "2026-10-12": {
+          "Open": 3311.0,
+          "High": 3364.4,
+          "Low": 3296.7,
+          "Close": 3330.2,
+          "Volume": 3342319
+        },
+        "2026-10-13": {
+          "Open": 3332.0,
+          "High": 3403.2,
+          "Low": 3290.2,
+          "Close": 3375.4,
+          "Volume": 4119552
+        },
+        "2026-10-14": {
+          "Open": 3375.4,
+          "High": 3408.3,
+          "Low": 3320.0,
+          "Close": 3338.0,
+          "Volume": 3001424
+        },
+        "2026-10-15": {
+          "Open": 3342.0,
+          "High": 3445.0,
+          "Low": 3315.2,
+          "Close": 3428.0,
+          "Volume": 5223929
+        },
+        "2026-10-16": {
+          "Open": 3450.0,
+          "High": 3455.0,
+          "Low": 3310.6,
+          "Close": 3363.0,
+          "Volume": 4637587
+        },
+        "2026-10-19": {
+          "Open": 3363.0,
+          "High": 3396.4,
+          "Low": 3330.0,
+          "Close": 3336.0,
+          "Volume": 1702894
+        },
+        "2026-10-21": {
+          "Open": 3360.0,
+          "High": 3381.7,
+          "Low": 3240.3,
+          "Close": 3248.3,
+          "Volume": 2335272
+        },
+        "2026-10-22": {
+          "Open": 3247.0,
+          "High": 3268.5,
+          "Low": 3195.5,
+          "Close": 3265.0,
+          "Volume": 1797599
+        },
+        "2026-10-23": {
+          "Open": 3270.0,
+          "High": 3290.4,
+          "Low": 3190.0,
+          "Close": 3230.8,
+          "Volume": 1983937
+        },
+        "2026-10-26": {
+          "Open": 3213.0,
+          "High": 3379.3,
+          "Low": 3213.0,
+          "Close": 3359.0,
+          "Volume": 4231436
+        },
+        "2026-10-27": {
+          "Open": 3379.0,
+          "High": 3467.0,
+          "Low": 3375.1,
+          "Close": 3441.1,
+          "Volume": 4508338
+        },
+        "2026-10-28": {
+          "Open": 3440.0,
+          "High": 3509.8,
+          "Low": 3425.1,
+          "Close": 3485.0,
+          "Volume": 3042975
+        },
+        "2026-10-29": {
+          "Open": 3490.0,
+          "High": 3537.5,
+          "Low": 3482.8,
+          "Close": 3502.0,
+          "Volume": 2802232
+        },
+        "2026-10-30": {
+          "Open": 3490.0,
+          "High": 3525.0,
+          "Low": 3465.6,
+          "Close": 3510.4,
+          "Volume": 2792342
+        },
+        "2026-11-02": {
+          "Open": 3524.9,
+          "High": 3535.0,
+          "Low": 3475.4,
+          "Close": 3490.0,
+          "Volume": 1977841
+        },
+        "2026-11-03": {
+          "Open": 3502.0,
+          "High": 3677.9,
+          "Low": 3471.7,
+          "Close": 3665.7,
+          "Volume": 6062222
+        },
+        "2026-11-04": {
+          "Open": 3665.7,
+          "High": 3665.7,
+          "Low": 3576.8,
+          "Close": 3601.5,
+          "Volume": 4215321
+        },
+        "2026-11-05": {
+          "Open": 3665.0,
+          "High": 3842.0,
+          "Low": 3651.7,
+          "Close": 3790.0,
+          "Volume": 10411266
+        },
+        "2026-11-06": {
+          "Open": 3769.0,
+          "High": 3831.3,
+          "Low": 3714.3,
+          "Close": 3800.0,
+          "Volume": 4103624
+        },
+        "2026-11-08": {
+          "Open": 3830.0,
+          "High": 3849.0,
+          "Low": 3781.3,
+          "Close": 3800.0,
+          "Volume": 909523
+        },
+        "2026-11-09": {
+          "Open": 3800.0,
+          "High": 3819.0,
+          "Low": 3756.1,
+          "Close": 3816.6,
+          "Volume": 2620063
+        },
+        "2026-11-11": {
+          "Open": 3841.8,
+          "High": 3929.3,
+          "Low": 3823.5,
+          "Close": 3906.0,
+          "Volume": 3908936
+        },
+        "2026-11-12": {
+          "Open": 3929.0,
+          "High": 3954.2,
+          "Low": 3862.7,
+          "Close": 3909.1,
+          "Volume": 3064405
+        },
+        "2026-11-13": {
+          "Open": 3899.0,
+          "High": 3955.0,
+          "Low": 3875.0,
+          "Close": 3937.7,
+          "Volume": 2931648
+        },
+        "2026-11-16": {
+          "Open": 3937.7,
+          "High": 3969.4,
+          "Low": 3862.4,
+          "Close": 3887.4,
+          "Volume": 2273785
+        },
+        "2026-11-17": {
+          "Open": 3940.0,
+          "High": 4003.3,
+          "Low": 3842.0,
+          "Close": 3864.9,
+          "Volume": 7214012
+        },
+        "2026-11-18": {
+          "Open": 3864.9,
+          "High": 3921.4,
+          "Low": 3708.0,
+          "Close": 3755.7,
+          "Volume": 4421992
+        },
+        "2026-11-19": {
+          "Open": 3765.0,
+          "High": 3810.0,
+          "Low": 3716.0,
+          "Close": 3765.0,
+          "Volume": 2452008
+        },
+        "2026-11-20": {
+          "Open": 3745.0,
+          "High": 3799.0,
+          "Low": 3694.0,
+          "Close": 3781.0,
+          "Volume": 3543367
+        },
+        "2026-11-23": {
+          "Open": 3800.0,
+          "High": 3816.4,
+          "Low": 3723.3,
+          "Close": 3757.0,
+          "Volume": 2412296
+        },
+        "2026-11-25": {
+          "Open": 3787.0,
+          "High": 3837.6,
+          "Low": 3754.1,
+          "Close": 3775.2,
+          "Volume": 2472804
+        },
+        "2026-11-26": {
+          "Open": 3812.0,
+          "High": 3998.0,
+          "Low": 3808.9,
+          "Close": 3990.4,
+          "Volume": 6445633
+        },
+        "2026-11-27": {
+          "Open": 3990.4,
+          "High": 4079.9,
+          "Low": 3941.3,
+          "Close": 3945.0,
+          "Volume": 4825910
+        },
+        "2026-11-30": {
+          "Open": 3989.0,
+          "High": 4054.7,
+          "Low": 3972.0,
+          "Close": 4052.6,
+          "Volume": 2964481
+        },
+        "2026-12-01": {
+          "Open": 4035.0,
+          "High": 4164.8,
+          "Low": 4015.1,
+          "Close": 4080.0,
+          "Volume": 4659851
+        },
+        "2026-12-02": {
+          "Open": 4080.0,
+          "High": 4088.0,
+          "Low": 3961.6,
+          "Close": 3970.0,
+          "Volume": 2560547
+        },
+        "2026-12-03": {
+          "Open": 4025.0,
+          "High": 4086.7,
+          "Low": 3982.6,
+          "Close": 4078.6,
+          "Volume": 4280006
+        },
+        "2026-12-04": {
+          "Open": 4050.7,
+          "High": 4128.9,
+          "Low": 4034.0,
+          "Close": 4121.4,
+          "Volume": 2962755
+        },
+        "2026-12-07": {
+          "Open": 4135.8,
+          "High": 4139.0,
+          "Low": 4041.0,
+          "Close": 4078.9,
+          "Volume": 2387531
+        },
+        "2026-12-08": {
+          "Open": 4085.0,
+          "High": 4089.0,
+          "Low": 4026.5,
+          "Close": 4048.0,
+          "Volume": 1889985
+        },
+        "2026-12-09": {
+          "Open": 4050.0,
+          "High": 4175.0,
+          "Low": 4025.3,
+          "Close": 4114.5,
+          "Volume": 3571335
+        },
+        "2026-12-10": {
+          "Open": 4105.0,
+          "High": 4122.0,
+          "Low": 4005.6,
+          "Close": 4039.0,
+          "Volume": 3184682
+        },
+        "2026-12-11": {
+          "Open": 3994.0,
+          "High": 4130.0,
+          "Low": 3965.9,
+          "Close": 4085.0,
+          "Volume": 3370125
+        },
+        "2026-12-14": {
+          "Open": 4090.0,
+          "High": 4148.0,
+          "Low": 4035.1,
+          "Close": 4119.0,
+          "Volume": 3522140
+        },
+        "2026-12-15": {
+          "Open": 4130.0,
+          "High": 4163.2,
+          "Low": 4036.1,
+          "Close": 4060.0,
+          "Volume": 2379331
+        },
+        "2026-12-16": {
+          "Open": 4043.0,
+          "High": 4082.3,
+          "Low": 4018.0,
+          "Close": 4038.0,
+          "Volume": 1583444
+        },
+        "2026-12-17": {
+          "Open": 4037.0,
+          "High": 4037.0,
+          "Low": 3923.0,
+          "Close": 3953.0,
+          "Volume": 3570963
+        }
+      },
+      "error": null
+    },
+    {
+      "symbol": "DBCORP",
+      "status": "SUCCESS",
+      "direction": "UP",
+      "confidence": 0.5275365114212036,
+      "probability_up": 0.5275365114212036,
+      "probability_down": 0.4724634885787964,
+      "latest_close": 140.15,
+      "historical_data": {
+        "2026-09-22": {
+          "Open": 184.62,
+          "High": 184.62,
+          "Low": 181.55,
+          "Close": 183.04,
+          "Volume": 62503
+        },
+        "2026-09-23": {
+          "Open": 184.56,
+          "High": 184.56,
+          "Low": 181.87,
+          "Close": 182.22,
+          "Volume": 61966
+        },
+        "2026-09-24": {
+          "Open": 182.0,
+          "High": 182.79,
+          "Low": 179.2,
+          "Close": 180.31,
+          "Volume": 51129
+        },
+        "2026-09-25": {
+          "Open": 180.31,
+          "High": 183.0,
+          "Low": 178.1,
+          "Close": 181.71,
+          "Volume": 40295
+        },
+        "2026-09-28": {
+          "Open": 182.61,
+          "High": 182.61,
+          "Low": 178.01,
+          "Close": 178.55,
+          "Volume": 41285
+        },
+        "2026-09-29": {
+          "Open": 178.0,
+          "High": 179.88,
+          "Low": 174.72,
+          "Close": 175.73,
+          "Volume": 102069
+        },
+        "2026-09-30": {
+          "Open": 177.02,
+          "High": 181.6,
+          "Low": 174.01,
+          "Close": 175.38,
+          "Volume": 195863
+        },
+        "2026-10-01": {
+          "Open": 175.38,
+          "High": 178.7,
+          "Low": 169.81,
+          "Close": 172.52,
+          "Volume": 101816
+        },
+        "2026-10-05": {
+          "Open": 175.0,
+          "High": 177.19,
+          "Low": 170.01,
+          "Close": 171.08,
+          "Volume": 113125
+        },
+        "2026-10-06": {
+          "Open": 172.95,
+          "High": 175.08,
+          "Low": 170.56,
+          "Close": 173.57,
+          "Volume": 80253
+        },
+        "2026-10-07": {
+          "Open": 172.52,
+          "High": 175.7,
+          "Low": 170.06,
+          "Close": 171.05,
+          "Volume": 95488
+        },
+        "2026-10-08": {
+          "Open": 170.14,
+          "High": 172.99,
+          "Low": 166.1,
+          "Close": 167.39,
+          "Volume": 59442
+        },
+        "2026-10-09": {
+          "Open": 169.0,
+          "High": 174.0,
+          "Low": 167.4,
+          "Close": 172.95,
+          "Volume": 64126
+        },
+        "2026-10-12": {
+          "Open": 171.5,
+          "High": 177.7,
+          "Low": 171.49,
+          "Close": 176.33,
+          "Volume": 57719
+        },
+        "2026-10-13": {
+          "Open": 174.2,
+          "High": 178.5,
+          "Low": 174.0,
+          "Close": 176.38,
+          "Volume": 33584
+        },
+        "2026-10-14": {
+          "Open": 176.25,
+          "High": 179.16,
+          "Low": 175.21,
+          "Close": 178.21,
+          "Volume": 29734
+        },
+        "2026-10-15": {
+          "Open": 178.5,
+          "High": 178.5,
+          "Low": 165.0,
+          "Close": 166.57,
+          "Volume": 780999
+        },
+        "2026-10-16": {
+          "Open": 167.01,
+          "High": 168.56,
+          "Low": 165.0,
+          "Close": 165.9,
+          "Volume": 95145
+        },
+        "2026-10-19": {
+          "Open": 166.0,
+          "High": 167.01,
+          "Low": 162.0,
+          "Close": 163.06,
+          "Volume": 73894
+        },
+        "2026-10-21": {
+          "Open": 162.1,
+          "High": 163.46,
+          "Low": 157.1,
+          "Close": 158.14,
+          "Volume": 66630
+        },
+        "2026-10-22": {
+          "Open": 157.2,
+          "High": 159.0,
+          "Low": 153.1,
+          "Close": 153.88,
+          "Volume": 72834
+        },
+        "2026-10-23": {
+          "Open": 153.88,
+          "High": 154.33,
+          "Low": 145.0,
+          "Close": 147.42,
+          "Volume": 110569
+        },
+        "2026-10-26": {
+          "Open": 147.42,
+          "High": 147.99,
+          "Low": 143.01,
+          "Close": 146.81,
+          "Volume": 82516
+        },
+        "2026-10-27": {
+          "Open": 147.8,
+          "High": 150.94,
+          "Low": 145.03,
+          "Close": 148.44,
+          "Volume": 53060
+        },
+        "2026-10-28": {
+          "Open": 148.51,
+          "High": 151.09,
+          "Low": 145.52,
+          "Close": 149.04,
+          "Volume": 86790
+        },
+        "2026-10-29": {
+          "Open": 149.87,
+          "High": 150.34,
+          "Low": 146.26,
+          "Close": 148.18,
+          "Volume": 41172
+        },
+        "2026-10-30": {
+          "Open": 148.18,
+          "High": 148.18,
+          "Low": 140.35,
+          "Close": 143.14,
+          "Volume": 102306
+        },
+        "2026-11-02": {
+          "Open": 143.1,
+          "High": 148.89,
+          "Low": 142.21,
+          "Close": 147.12,
+          "Volume": 37719
+        },
+        "2026-11-03": {
+          "Open": 148.01,
+          "High": 149.69,
+          "Low": 145.95,
+          "Close": 147.89,
+          "Volume": 25545
+        },
+        "2026-11-04": {
+          "Open": 148.95,
+          "High": 159.0,
+          "Low": 145.91,
+          "Close": 154.88,
+          "Volume": 55805
+        },
+        "2026-11-05": {
+          "Open": 157.42,
+          "High": 160.9,
+          "Low": 154.88,
+          "Close": 156.45,
+          "Volume": 120761
+        },
+        "2026-11-06": {
+          "Open": 157.92,
+          "High": 157.92,
+          "Low": 153.68,
+          "Close": 154.89,
+          "Volume": 48361
+        },
+        "2026-11-08": {
+          "Open": 154.38,
+          "High": 156.4,
+          "Low": 153.0,
+          "Close": 155.77,
+          "Volume": 13703
+        },
+        "2026-11-09": {
+          "Open": 156.89,
+          "High": 157.34,
+          "Low": 153.31,
+          "Close": 154.04,
+          "Volume": 58553
+        },
+        "2026-11-11": {
+          "Open": 154.42,
+          "High": 160.0,
+          "Low": 154.42,
+          "Close": 155.21,
+          "Volume": 70676
+        },
+        "2026-11-12": {
+          "Open": 156.0,
+          "High": 158.19,
+          "Low": 153.06,
+          "Close": 154.41,
+          "Volume": 73649
+        },
+        "2026-11-13": {
+          "Open": 155.95,
+          "High": 156.86,
+          "Low": 152.91,
+          "Close": 155.14,
+          "Volume": 31927
+        },
+        "2026-11-16": {
+          "Open": 154.48,
+          "High": 155.89,
+          "Low": 152.61,
+          "Close": 154.28,
+          "Volume": 36086
+        },
+        "2026-11-17": {
+          "Open": 154.9,
+          "High": 155.1,
+          "Low": 153.01,
+          "Close": 153.96,
+          "Volume": 37331
+        },
+        "2026-11-18": {
+          "Open": 154.55,
+          "High": 154.99,
+          "Low": 147.23,
+          "Close": 148.51,
+          "Volume": 68192
+        },
+        "2026-11-19": {
+          "Open": 148.51,
+          "High": 151.48,
+          "Low": 147.8,
+          "Close": 148.35,
+          "Volume": 72255
+        },
+        "2026-11-20": {
+          "Open": 146.8,
+          "High": 154.95,
+          "Low": 146.1,
+          "Close": 150.42,
+          "Volume": 38440
+        },
+        "2026-11-23": {
+          "Open": 152.14,
+          "High": 152.14,
+          "Low": 145.87,
+          "Close": 148.48,
+          "Volume": 48886
+        },
+        "2026-11-25": {
+          "Open": 149.99,
+          "High": 149.99,
+          "Low": 145.61,
+          "Close": 147.31,
+          "Volume": 41568
+        },
+        "2026-11-26": {
+          "Open": 147.48,
+          "High": 149.75,
+          "Low": 145.8,
+          "Close": 146.17,
+          "Volume": 32073
+        },
+        "2026-11-27": {
+          "Open": 147.0,
+          "High": 152.0,
+          "Low": 146.61,
+          "Close": 149.82,
+          "Volume": 38018
+        },
+        "2026-11-30": {
+          "Open": 149.2,
+          "High": 151.9,
+          "Low": 144.12,
+          "Close": 146.24,
+          "Volume": 107677
+        },
+        "2026-12-01": {
+          "Open": 149.0,
+          "High": 149.0,
+          "Low": 140.05,
+          "Close": 143.75,
+          "Volume": 135998
+        },
+        "2026-12-02": {
+          "Open": 144.4,
+          "High": 144.98,
+          "Low": 143.12,
+          "Close": 143.9,
+          "Volume": 27013
+        },
+        "2026-12-03": {
+          "Open": 144.0,
+          "High": 147.0,
+          "Low": 141.8,
+          "Close": 142.05,
+          "Volume": 78686
+        },
+        "2026-12-04": {
+          "Open": 142.05,
+          "High": 143.99,
+          "Low": 140.2,
+          "Close": 142.27,
+          "Volume": 144313
+        },
+        "2026-12-07": {
+          "Open": 143.31,
+          "High": 145.45,
+          "Low": 141.1,
+          "Close": 141.97,
+          "Volume": 113148
+        },
+        "2026-12-08": {
+          "Open": 142.2,
+          "High": 145.8,
+          "Low": 140.0,
+          "Close": 140.86,
+          "Volume": 147190
+        },
+        "2026-12-09": {
+          "Open": 141.0,
+          "High": 141.75,
+          "Low": 139.4,
+          "Close": 140.79,
+          "Volume": 86072
+        },
+        "2026-12-10": {
+          "Open": 141.48,
+          "High": 142.87,
+          "Low": 140.15,
+          "Close": 141.41,
+          "Volume": 53697
+        },
+        "2026-12-11": {
+          "Open": 142.0,
+          "High": 142.0,
+          "Low": 139.15,
+          "Close": 139.63,
+          "Volume": 66968
+        },
+        "2026-12-14": {
+          "Open": 140.89,
+          "High": 140.89,
+          "Low": 138.01,
+          "Close": 138.87,
+          "Volume": 66638
+        },
+        "2026-12-15": {
+          "Open": 139.0,
+          "High": 143.59,
+          "Low": 138.2,
+          "Close": 143.07,
+          "Volume": 93312
+        },
+        "2026-12-16": {
+          "Open": 143.98,
+          "High": 143.98,
+          "Low": 140.15,
+          "Close": 141.08,
+          "Volume": 77445
+        },
+        "2026-12-17": {
+          "Open": 141.0,
+          "High": 141.2,
+          "Low": 139.5,
+          "Close": 140.15,
+          "Volume": 31127
+        }
+      },
+      "error": null
+    }
+  ],
+  "combined_signals": [
+    {
+      "symbol": "BSE",
+      "llm_action": "BUY_SIGNAL",
+      "llm_reason": "Stock jumped 7.6% as brokerages raised targets following pricing revision.",
+      "ml_direction": "UP",
+      "ml_confidence": 0.6755935549736023,
+      "recommendation": "HOLD",
+      "latest_price": 3953.0
+    },
+    {
+      "symbol": "DBCORP",
+      "llm_action": "WATCH",
+      "llm_reason": "Serving as key domestic contract chipmaker for Huawei, facing constraints and yields above 40% for AI-chip dies.",
+      "ml_direction": "UP",
+      "ml_confidence": 0.5275365114212036,
+      "recommendation": "HOLD",
+      "latest_price": 140.15
+    }
+  ]
+}
